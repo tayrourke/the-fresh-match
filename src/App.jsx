@@ -7,7 +7,7 @@ import {
   summarizeAnswers,
 } from "./engine/match";
 import { buildLanes, bodyLaneLabel } from "./engine/lanes";
-import { ShopLane, RoutineFold } from "./components/ShopLanes";
+import { ShopLane } from "./components/ShopLanes";
 import { LeaveBehindCard } from "./components/LeaveBehindCard";
 import { LegitSection } from "./components/LegitSection";
 import { ShelfPrompt } from "./components/ShelfPrompt";
@@ -687,8 +687,6 @@ export default function App() {
             <ShopLane label="Skincare" items={lanes.skincare} />
             <ShopLane label={bodyLaneLabel(lanes.body)} items={lanes.body} more={lanes.bodyMore} />
             <ShopLane label="Supplements" items={lanes.supplements} />
-
-            <RoutineFold face={face} />
 
             <LeaveBehindCard
               name={guestName}
